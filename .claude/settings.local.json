@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(/usr/bin/python3 -m pip install:*)",
+      "Bash(/usr/bin/python3:*)",
+      "Bash(curl:*)",
+      "Bash(./venv/bin/pip:*)",
+      "Bash(./venv/bin/python:*)"
+    ]
+  }
+}

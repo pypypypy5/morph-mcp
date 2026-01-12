@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+*.egg-info/
+dist/
+build/
+generated/*.py
+!generated/.gitkeep
+*.log
+.env
+test_manual.py
+test_example_com.py

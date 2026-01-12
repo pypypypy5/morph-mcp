@@ -1,0 +1,8 @@
+fastmcp
+httpx
+beautifulsoup4
+openai
+anthropic
+pytest
+pytest-asyncio
+pytest-mock
